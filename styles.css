@@ -1,0 +1,458 @@
+/* Reset básico para mejor consistencia */
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+    line-height: 1.6;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('img/Menus/Fondo5.jpeg');
+
+    background-size: cover;
+    /* Cubre toda la pantalla */
+    background-position: center;
+    /* Centra la imagen */
+    background-attachment: fixed;
+    /* La imagen no se mueve al hacer scroll */
+    background-repeat: no-repeat;
+    /* No repite la imagen */
+
+    /* Color de texto por defecto (blanco) para que contraste */
+    color: #FFFFFF;
+
+    /* Ajustes para que no haya márgenes blancos y tipo de letra */
+    margin: 0;
+
+}
+
+header {
+    width: 100%;
+    height: 200px;
+    /* Puedes ajustar esta altura */
+    overflow: hidden;
+    /* Evita que se salga */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*background-color: #FFFEF2;*/
+    /*
+      width: 100%;
+  height: 200px;
+  overflow: hidden;
+    background-color: #FFFEF2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #FFFFFF;
+    padding: 10px 10px;
+    /* border-bottom: 3px solid #FFC107;  Un pequeño acento dorado */
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-style: italic;
+    font-size: 1.5em;
+}
+
+header img {
+    /* Estilo para la imagen */
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* Asegura que no se reduzca si el espacio es limitado */
+    flex-shrink: 0;
+    display: block;
+    /* evita el espacio extra que deja el inline */
+    margin-left: auto;
+    /* margen automático a la izquierda */
+    margin-right: auto;
+}
+
+main {
+    background-color: rgba(255, 179, 145, 0.5);
+    /* <-- El 0.5 es 50% */
+    color: #000;
+    /* Texto negro, totalmente opaco */
+    padding: 10px;
+
+
+    width: 90%;
+    max-width: 950px;
+    margin: 25px auto;
+    /* Centra el contenido */
+
+    border-radius: 8px;
+    /* Bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    /* Sombra suave */
+}
+
+#h3 {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    text-align: center;
+}
+
+#p {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    text-align: justify;
+}
+
+/* Sección de Platillos */
+#platillos {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#platillos h2 {
+    color: #f7f7f7;
+    font-size: 2em;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #ccc;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.contenido-centrado {
+    /* Convierte este contenedor también en un Flexbox */
+    display: flex;
+    /* Establece la dirección en columna para que los elementos caigan en cascada */
+    flex-direction: column;
+    /* **Centra horizontalmente todo el contenido interno** */
+    align-items: center;
+
+    /* Opcional: Asegura que ocupe el espacio principal */
+    flex-grow: 1;
+}
+
+.madera {
+    /*background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('textura.jpg');*/
+    /* Establece una imagen de fondo y se asegura de que se repita */
+    background-image: url('img/Menus/textura.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    /* Aplica un color de fondo sólido como respaldo */
+    background-color: rgba(0, 0, 0, 0.5);
+    background-position: center;
+    /* Opcional: Define el tamaño y el espaciado para ver el efecto */
+    background-attachment: fixed;
+    position: relative;
+    isolation: isolate;
+
+
+}
+
+.contenedor-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    border: 0px;
+    padding: 10px;
+}
+
+.columna {
+    /* Estilos visuales (opcional) */
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.menu-item-nosotros {
+    background-color: #F0CFB6;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+    align-items: center;
+    text-align: left;
+}
+
+.menu-item-nosotros:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item-nosotros p {
+    height: auto;
+    text-align: justify;
+    font-family: italic, serif;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.menu-item-guar-ensa {
+    text-align: center;
+    width: 280px;
+    height: 320px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+    border: 1px solid #ccc;
+    padding: 10px;
+
+}
+
+.menu-item-guar-ensa:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item-guar-ensa img {
+
+
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+
+}
+
+.menu-item-guar-ensa h3 {
+    color: #B22222;
+    /* Rojo ladrillo */
+    margin-bottom: 10px;
+}
+
+.menu-item {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item img {
+    height: 200px;
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+
+}
+
+.menu-item h3 {
+    color: #B22222;
+    /* Rojo ladrillo */
+    margin-bottom: 10px;
+}
+
+/* Icono de WhatsApp Flotante */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366;
+    /* Color de WhatsApp */
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 999;
+    line-height: 60px;
+    /* Para centrar el ícono */
+    text-decoration: none;
+    /* Quitar subrayado si se usa texto */
+    padding: 0;
+    transition: all 0.3s;
+}
+
+.imagen-responsive {
+    width: 100%;
+    /* Ocupa el 100% del ancho de su contenedor */
+    max-width: 230px;
+    /* Pero no más grande que 600px */
+    height: auto;
+    /* Mantiene la proporción */
+}
+
+.whatsapp-float:hover {
+    width: auto;
+    padding: 0 20px;
+    border-radius: 30px;
+}
+
+/* Estilo para el texto que aparece al hacer hover */
+.whatsapp-float:hover::before {
+    content: "Contáctanos ";
+    font-size: 16px;
+    vertical-align: middle;
+    margin-right: 5px;
+    display: inline-block;
+}
+
+.whatsapp-float i {
+    font-size: 30px;
+    vertical-align: middle;
+}
+
+/* Pie de Página */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 30px 15px;
+    clear: both;
+    position: both;
+
+    /*    background-color: #333;
+
+    padding: 20px;
+    text-align: left;*/
+    /*
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;*/
+}
+
+.footer-contenido {
+    display: flex;
+    flex-direction: column;
+    /* todo en columna siempre */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* texto centrado */
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto
+        /*
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 410px;
+    flex-wrap: wrap;*/
+        /* separa el logo y el texto */
+
+        /* evita problemas en pantallas pequeñas */
+}
+
+.copy {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #aaa;
+    /*
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #555;*/
+}
+
+footer img {
+    position: absolute;
+    left: 0;
+    /* se alinea a la izquierda del footer */
+    width: 180px;
+    height: auto;
+    /* Estilo para la imagen */
+    /*width: 200px;
+    height: auto;
+    flex-shrink: 0;*/
+    /* Asegura que no se reduzca si el espacio es limitado */
+
+}
+
+.direccion {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    max-width: 500px;
+
+    /*
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    max-width: 500px;
+    margin-bottom: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #555;*/
+}
+
+.direccion h3 {
+    color: #f7f7f7;
+    margin-bottom: 10px;
+}
+
+.direccion p {
+    margin-bottom: 5px;
+    line-height: 1.4;
+}
+
+.contenido-izquierdo {
+    float: left;
+    margin-right: 15px;
+    /* Espacio para que el texto no se pegue */
+}
+
+/* Diseño Responsive para dispositivos pequeños */
+@media (min-width: 600px) {
+    .contenedor-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        align-items: center;
+    }
+
+    .menu-item-guar-ensa {
+        align-items: center;
+    }
+
+    .menu-item {
+        display: flex;
+        align-items: center;
+        text-align: left;
+        gap: 20px;
+    }
+
+    .menu-item img {
+        width: 40%;
+        max-height: 200px;
+        margin-bottom: 0;
+    }
+
+    .footer-contenido img {
+        width: 150px;
+    }
+
+    .copy {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .contenedor-grid {
+        grid-template-columns: 1fr;
+        align-items: center;
+    }
+}
